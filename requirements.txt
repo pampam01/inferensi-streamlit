@@ -1,0 +1,8 @@
+# scikit-learn dikunci ke 1.6.1 agar cocok dengan file model .joblib
+streamlit==1.69.0
+pandas==3.1.2
+numpy==2.6.0
+scikit-learn==1.6.1
+imbalanced-learn==0.14.2
+xgboost==3.5.0
+joblib==1.6.0
