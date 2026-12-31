@@ -4,5 +4,6 @@ pandas==3.1.2
 numpy==2.6.0
 scikit-learn==1.6.1
 imbalanced-learn==0.14.2
-xgboost==3.5.0
+# xgboost-cpu menghindari unduhan paket CUDA (nvidia-nccl) di server CPU
+xgboost-cpu==3.5.0
 joblib==1.6.0
